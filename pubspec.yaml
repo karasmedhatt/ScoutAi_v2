@@ -1,0 +1,56 @@
+name: scoutai
+description: ScoutAI - Sports Community & Talent Discovery Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  
+  # Functional Programming
+  dartz: ^0.10.1
+  
+  # Routing
+  go_router: ^13.0.0
+  
+  # Backend & Database
+  supabase_flutter: ^2.5.0
+  
+  # UI & Styling
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Media
+  video_player: ^2.8.1
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.0
+  file_picker: ^8.0.0
+  
+  # Network & Upload
+  http: ^1.2.0
+  dio: ^5.4.0
+  
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
